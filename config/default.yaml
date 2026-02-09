@@ -1,0 +1,23 @@
+# Default configuration for Kafka Topic Management
+#
+# Override these values via command-line flags or by creating config/local.yaml
+
+bootstrap_servers: "localhost:9092"
+
+# Default topic settings
+topic_defaults:
+  partitions: 1
+  replication_factor: 1
+
+# AdminClient configuration passed to confluent-kafka
+admin_client:
+  # socket.timeout.ms: 30000
+  # request.timeout.ms: 30000
+
+# Security settings (uncomment and configure as needed)
+# security:
+#   security.protocol: SASL_SSL
+#   sasl.mechanism: PLAIN
+#   sasl.username: ""
+#   sasl.password: ""
+#   ssl.ca.location: /path/to/ca-cert.pem
